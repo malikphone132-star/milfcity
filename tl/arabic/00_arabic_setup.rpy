@@ -19,12 +19,19 @@ translate arabic python:
     gui.quick_button_text_size = 26
     gui.choice_button_text_size = 34
     gui.choice_button_width = 1600
-    gui.textbox_height = 280
+    gui.textbox_height = 260
     gui.name_xpos = 140
-    gui.name_ypos = 14
+    gui.name_ypos = 12
     gui.dialogue_xpos = 140
-    gui.dialogue_ypos = 72
+    gui.dialogue_ypos = 68
     gui.dialogue_width = 1640
+
+    # Lighter semi-transparent textbox (~40% black) with soft text outlines
+    # so characters stay clearly visible while text stays sharp on bright scenes.
+    style.window.background = Solid("#00000066")
+    style.say_dialogue.outlines = [(2, "#000000aa", 0, 0)]
+    style.say_label.outlines = [(2, "#000000aa", 0, 0)]
+    style.quick_button_text.outlines = [(1, "#000000cc", 0, 0)]
 
 translate None python:
     gui.text_font = "DejaVuSans.ttf"
@@ -46,3 +53,7 @@ translate None python:
     gui.dialogue_xpos = 402
     gui.dialogue_ypos = 75
     gui.dialogue_width = 1116
+    style.window.background = Image("gui/textbox.png", xalign=0.5, yalign=1.0)
+    style.say_dialogue.outlines = []
+    style.say_label.outlines = []
+    style.quick_button_text.outlines = []
